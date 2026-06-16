@@ -1,0 +1,305 @@
+.airline-details-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 70vh;
+}
+
+.airline-details-back {
+  margin-bottom: 24px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.back-link:hover {
+  color: #764ba2;
+  transform: translateX(-4px);
+}
+
+.airline-details-card {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+.airline-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+
+.airline-logo-wrapper {
+  flex-shrink: 0;
+}
+
+.airline-detail-logo {
+  width: 120px;
+  height: 80px;
+  object-fit: contain;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.airline-header-info h1 {
+  font-size: 2rem;
+  color: #1a202c;
+  margin-bottom: 4px;
+}
+
+.airline-code-detail {
+  color: #718096;
+  font-size: 1rem;
+}
+
+.airline-code-detail strong {
+  color: #667eea;
+}
+
+.airline-tags {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  background: #f3f4f6;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.tag.alliance {
+  background: #667eea20;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.airline-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.stat-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+.stat-icon {
+  font-size: 1.5rem;
+  color: #667eea;
+}
+
+.stat-box h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+}
+
+.stat-box p {
+  color: #718096;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.airline-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.info-card {
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 12px;
+}
+
+.info-card h4 {
+  color: #718096;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.info-card p {
+  font-weight: 600;
+  color: #1a202c;
+  font-size: 1rem;
+}
+
+.airline-routes {
+  padding: 24px 0;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.airline-routes h3 {
+  font-size: 1.1rem;
+  color: #1a202c;
+  margin-bottom: 16px;
+}
+
+.routes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.route-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #f8fafc;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.route-from {
+  font-weight: 500;
+  color: #1a202c;
+}
+
+.route-arrow {
+  color: #667eea;
+}
+
+.route-to {
+  font-weight: 500;
+  color: #1a202c;
+}
+
+.airline-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 24px;
+  flex-wrap: wrap;
+}
+
+.airline-actions .btn {
+  padding: 12px 32px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.airline-actions .btn-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+}
+
+.airline-actions .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.airline-actions .btn-secondary {
+  background: #f8fafc;
+  color: #1a202c;
+  border: 2px solid #e2e8f0;
+}
+
+.airline-actions .btn-secondary:hover {
+  background: #edf2f7;
+}
+
+.error-container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.error-container h2 {
+  font-size: 2rem;
+  color: #1a202c;
+  margin-bottom: 8px;
+}
+
+.error-container p {
+  color: #718096;
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .airline-details-card {
+    padding: 20px;
+  }
+
+  .airline-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .airline-tags {
+    justify-content: center;
+  }
+
+  .airline-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .airline-info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .routes-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .airline-actions {
+    flex-direction: column;
+  }
+
+  .airline-actions .btn {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .airline-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .airline-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .routes-grid {
+    grid-template-columns: 1fr;
+  }
+}

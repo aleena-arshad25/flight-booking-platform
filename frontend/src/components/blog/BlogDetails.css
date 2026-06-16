@@ -1,0 +1,375 @@
+.blog-details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  min-height: 70vh;
+}
+
+.blog-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.back-link:hover {
+  color: #764ba2;
+  transform: translateX(-4px);
+}
+
+.blog-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  color: #4a5568;
+  font-size: 0.9rem;
+}
+
+.action-btn:hover {
+  background: #edf2f7;
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.action-btn.bookmarked {
+  background: #667eea20;
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.blog-details-hero {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.blog-details-image {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.blog-details-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 40px;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  color: white;
+}
+
+.blog-details-overlay .blog-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.blog-details-overlay h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.blog-details-overlay .blog-meta {
+  display: flex;
+  gap: 24px;
+  font-size: 0.95rem;
+  opacity: 0.9;
+  flex-wrap: wrap;
+}
+
+.blog-details-overlay .blog-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.blog-details-body {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+.blog-content {
+  color: #4a5568;
+  line-height: 1.9;
+  font-size: 1.05rem;
+}
+
+.blog-content p {
+  margin-bottom: 20px;
+}
+
+.blog-intro {
+  font-size: 1.15rem;
+  color: #2d3748;
+  border-left: 4px solid #667eea;
+  padding-left: 20px;
+}
+
+.blog-highlights {
+  background: #f8fafc;
+  padding: 20px 24px;
+  border-radius: 12px;
+  margin: 24px 0;
+}
+
+.blog-highlights h3 {
+  color: #1a202c;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.blog-highlights ul {
+  list-style: none;
+  padding: 0;
+}
+
+.blog-highlights ul li {
+  padding: 6px 0;
+  color: #4a5568;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.blog-tags-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.blog-tags-bottom .tag {
+  display: inline-block;
+  padding: 4px 14px;
+  background: #f3f4f6;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.blog-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.blog-author-card {
+  background: #f8fafc;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.blog-author-card h3 {
+  color: #1a202c;
+  margin-bottom: 16px;
+}
+
+.author-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.author-info img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-info h4 {
+  color: #1a202c;
+  margin-bottom: 2px;
+}
+
+.author-info p {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.author-bio {
+  margin-top: 6px;
+  font-size: 0.85rem !important;
+  color: #4a5568 !important;
+}
+
+.blog-tags {
+  background: #f8fafc;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.blog-tags h3 {
+  color: #1a202c;
+  margin-bottom: 12px;
+}
+
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags-list .tag {
+  display: inline-block;
+  padding: 4px 14px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.blog-related {
+  background: #f8fafc;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.blog-related h3 {
+  color: #1a202c;
+  margin-bottom: 12px;
+}
+
+.related-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+  color: #4a5568;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.related-item:hover {
+  color: #667eea;
+}
+
+.related-item:last-child {
+  border-bottom: none;
+}
+
+.read-more-btn {
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+.blog-error-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  padding: 40px 20px;
+}
+
+.error-card {
+  text-align: center;
+  max-width: 500px;
+  padding: 40px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+.error-card h2 {
+  font-size: 2rem;
+  color: #1a202c;
+  margin-bottom: 12px;
+}
+
+.error-card p {
+  color: #718096;
+  margin-bottom: 24px;
+}
+
+.error-card .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 32px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.error-card .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+@media (max-width: 768px) {
+  .blog-details-image {
+    height: 250px;
+  }
+  
+  .blog-details-overlay {
+    padding: 20px;
+  }
+  
+  .blog-details-overlay h1 {
+    font-size: 1.5rem;
+  }
+  
+  .blog-details-body {
+    grid-template-columns: 1fr;
+  }
+  
+  .blog-details-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .blog-actions {
+    width: 100%;
+  }
+  
+  .action-btn {
+    flex: 1;
+    justify-content: center;
+  }
+  
+  .blog-details-overlay .blog-meta {
+    gap: 12px;
+    font-size: 0.85rem;
+  }
+}
