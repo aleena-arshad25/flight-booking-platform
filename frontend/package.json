@@ -4,6 +4,7 @@
   "private": true,
   "dependencies": {
     "@hookform/resolvers": "^3.3.2",
+<<<<<<< HEAD
     "axios": "^1.5.0",
     "react": "^18.2.0",
     "react-datepicker": "^4.16.0",
@@ -15,6 +16,11 @@
     "react-scripts": "5.0.1",
     "react-toastify": "^9.1.3",
     "yup": "^1.3.2"
+=======
+    "yup": "^1.3.2",
+    "react-query": "^3.39.3",
+    "react-scripts": "5.0.1"
+>>>>>>> 89190909a934b46463cf90e3d10feecb478f0efb
   },
   "scripts": {
     "start": "react-scripts start",
